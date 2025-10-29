@@ -1,0 +1,4 @@
+Place your media files here:
+- public/hero-loop.mp4 (hero background)
+- public/thumbnails/*.jpg
+- public/videos/*.mp4

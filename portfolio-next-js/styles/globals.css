@@ -1,0 +1,11 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { --accent: #06B6D4 }
+
+.btn{ @apply px-5 py-2 rounded-full font-semibold bg-primary text-white shadow-lg }
+.btn-outline{ @apply px-5 py-2 rounded-full font-semibold border border-slate-200 }
+.input{ @apply w-full p-3 rounded-lg border bg-white/60 }
+
+html, body, #__next { height: 100%; }
